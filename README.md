@@ -10,3 +10,18 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+# HR Backend
+
+## Setup
+1. Copy `.env` and add your API_KEY
+2. Install dependencies: `npm install`
+3. Run server: `npm run dev` (nodemon) or `npm start`
+
+## API Endpoints
+- POST `/api/upload-resume`  
+  Headers: Authorization: Bearer API_KEY  
+  Body: form-data → resume file
+
+- POST `/api/chat`  
+  Body: { "message": "text" }
